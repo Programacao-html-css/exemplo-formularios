@@ -1,0 +1,21 @@
+h1{
+    text-align: center;
+}
+
+.cadastro {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+    border:1px solid #ccc;
+}
+
+.field1 {
+    display: flex;    
+    margin-bottom: 20px;
+}
+.nrcpf {
+    margin-left: 20px;
+    width:100px;
+}
+
